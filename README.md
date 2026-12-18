@@ -1,4 +1,8 @@
 # English Zero to Hero (A0–C2)
+
+> **[Open the English interactive course](Learn.html)**
+> Download the HTML file and open it in your browser. Each of the 42 chapters has three checked steps. Progress stays in this browser when local storage is available. The original course is documented below.
+
 เว็บเรียนภาษาอังกฤษด้วยตนเองสำหรับผู้เรียนภาษาไทย รันบนเครื่องโดยไม่ต้องใช้บัญชี, API key หรือบริการเสียเงิน
 
 ## Quick start (Windows / macOS / Linux)

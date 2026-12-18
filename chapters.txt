@@ -1,0 +1,42 @@
+Spelling names|Say the letters one at a time. Ben becomes B-E-N. Check the order carefully.|Spell Sam~S-A-M|Spell Max~M-A-X|Spell May~M-A-Y
+Short vowel sounds|Listen for the vowel between the consonants. A rhyme shares the vowel and ending sound.|Rhymes with hat~cat|Rhymes with hit~sit|Rhymes with hot~pot
+Polite exchanges|Choose a phrase for the moment in the conversation.|Greet someone at 8 a.m.~Good morning.|Reply to thank you~You're welcome.|Say goodbye at bedtime~Good night.
+Telling time|Read minutes after the hour. Half means thirty minutes and a quarter means fifteen.|9:00~Nine o'clock|9:15~Quarter past nine|9:30~Half past nine
+Present forms of be|Match the subject to its verb. Compare I, one other person and several people.|I ___ ready.~am|Maya ___ ready.~is|The twins ___ ready.~are
+Simple instructions|Start with a verb. Use don't to stop an action and please to soften a request.|Ask someone to sit politely~Please sit down.|Prevent entry~Don't come in.|Tell someone to open a book~Open your book.
+Introductions|Give your name, origin and job in separate short sentences.|My ___ is Lena.~name|I'm ___ Canada.~from|I work ___ a designer.~as
+Daily routines|Add s for he or she in positive statements. After does, use the base form.|She ___ here every day.~works|Does he ___ here?~work|___ she work here?~Does
+Requests|Check who will perform the action. I asks permission and you asks another person to act.|Ask permission to sit~Can I sit here?|Ask for help~Could you help me?|Offer assistance~Can I help you?
+Food quantities|Count individual items. Measure liquids and other uncountable nouns as amounts.|How ___ eggs?~many|How ___ milk?~much|I'd like ___ rice.~some
+Directions|Use a landmark to describe the relationship between places.|On the other side of the street~opposite|Immediately beside~next to|In the middle of two shops~between
+Actions in progress|Use a present form of be followed by a verb ending in ing.|I ___ reading.~am|He ___ cooking.~is|They ___ running.~are
+Past simple|Use a past form for a finished event. Did carries the past tense in questions.|We ___ home yesterday.~went|Did you ___ home?~go|___ she go too?~Did
+Future intentions|Separate an existing plan, a spontaneous offer and a scheduled event.|Use going to for an existing plan~I'm going to visit Jo.|Offer help on the spot~I'll carry that.|State the timetable~The train leaves at six.
+Comparisons|Use a comparative for two things and a superlative for the top of a group.|As ___ as mine~fast|___ than mine~faster|The ___ of all~fastest
+Travel disruptions|Read the update before deciding what changed.|Leaves twenty minutes later~Delayed|Will no longer run~Cancelled|Now leaves from platform four instead of two~Platform changed
+Present perfect|Connect a past event to now with have or has plus a past participle. Use simple past for a finished date.|She ___ lost her keys.~has|They ___ lost their keys.~have|He ___ his keys yesterday.~lost
+Obligation|Separate a suggestion, a prohibition and an optional action.|It is a good idea. You ___ rest.~should|It is forbidden. You ___ enter.~mustn't|It is optional. You ___ attend.~don't have to
+Story timelines|Anchor the story at one past event. Use was plus ing for background and had plus a participle for an earlier action.|Background activity~I was cooking.|Interrupting event~The phone rang.|Already complete before the call~Jo had left.
+Conditional results|Use will for a real future possibility, would for an imagined present and would have for an unreal past.|If it rains, we ___ stay home.~will|If I were rich, I ___ travel.~would|If I had known, I ___ called.~would have
+Relative clauses|Identify whether the clause describes a person, a thing or possession.|The nurse ___ called~who|My bike, ___ is old, still works.~which|The writer ___ book won~whose
+Work email|Give a clear topic, request one action and specify a deadline.|Subject line~Draft review request|Polite request~Could you review the draft?|Deadline~Please reply by Friday.
+Discussion signals|Choose a phrase that tells listeners how the next idea connects.|Add support~Furthermore|Signal contrast~However|Introduce an illustration~For example
+Reported questions|After asked, use statement order. Use if for a yes or no question and retain question words for details.|Are you ready?~She asked if I was ready.|Where do you live?~She asked where I lived.|Why did you leave?~She asked why I had left.
+Describing repairs|Use active voice for the worker, passive for the object and have something done for the customer.|Name the worker as subject~Jo repaired the bike.|Focus on the object~The bike was repaired.|Focus on arranging the service~I had the bike repaired.
+Unreal time|Locate the consequence in time independently of the condition.|Past condition with present result~If I had slept, I would feel better now.|Past condition with past result~If I had slept, I would have felt better then.|Present hypothetical habit~If I slept more, I would feel better.
+Verb partnerships|Learn verbs with their usual objects as complete phrases.|___ a decision~make|___ responsibility~take|___ research using a formal verb~conduct
+Interview evidence|Use a challenge, your action and a measurable outcome to describe impact.|Describe the problem~Reports took two hours.|Explain your contribution~I automated the checks.|Quantify the result~Processing time fell by 70%.
+Percentage changes|A rate rises from 20% to 30%. Subtract for points and divide the difference by the starting rate for relative growth.|Starting rate~20%|Absolute difference~10 percentage points|Relative increase~50%
+Evaluating claims|Separate a data point from a broader inference and a reason for caution.|Observation~Four of five respondents agreed.|Limitation~Only five people replied.|Unsupported generalization~Everyone agrees.
+Hedging|Match the strength of a claim to the quality of evidence.|Express possibility~The change may help.|State a measured fact~Response time fell by 2 ms in this test.|Make an absolute prediction~It will always work.
+Inversion|A fronted negative adverb triggers auxiliary-before-subject order. Match the auxiliary to tense.|Rarely ___ I seen such care.~have|Never ___ she complain during yesterday’s shift.~did|Under no circumstances ___ visitors permitted inside.~are
+Source synthesis|Identify agreement, disagreement or a gap across two reports.|Both report lower costs~Convergence|One reports gains and one reports losses~Conflict|Neither measures long-term effects~Evidence gap
+Negotiating scope|A useful negotiation distinguishes a constraint, an exchange and a commitment.|Nonnegotiable deadline~Friday is fixed.|Conditional exchange~If we omit exports, can we ship Friday?|Assigned action~Ali will send the revised scope today.
+Cohesion|Choose a connector that makes the relationship explicit.|Result~Consequently|Concession~Nevertheless|Restatement~In other words
+Bug reports|Make a failure reproducible by separating the action from predicted and observed behavior.|Reproduction step~Click Save twice.|Expected behavior~One record should appear.|Actual behavior~Two records appeared.
+Implied meaning|Read the situation before inferring intent. A literal question can function as a request.|In a cold room, could you shut the window?~Request|At dinner, would you like more soup?~Offer|In a debate, I see it differently.~Disagreement
+Idiomatic decisions|Translate the image into a plain description of the decision.|On the fence~Undecided|Give it the green light~Approve it|Put it on ice~Postpone it
+Argument flaws|Identify what takes the place of relevant evidence.|Agree or you hate progress~False dilemma|Her proposal is wrong because she is rude~Personal attack|Two customers liked it, so everyone will~Hasty generalization
+Inference verbs|A writer can suggest a claim, a reader can derive it and a reviewer can test it.|Suggest indirectly~imply|Draw a conclusion~infer|Check against evidence~verify
+Plain language|Preserve scope and certainty when explaining technical terms.|High latency~Responses take a long time.|Partial outage~Some features are unavailable.|Possible configuration error~A setting may be wrong.
+Pilot recommendation|A small pilot was faster but produced more errors. Preserve both findings and limit the recommendation.|Balanced summary~Speed improved while accuracy fell.|Unresolved question~Will errors persist at scale?|Proportionate next action~Run a larger controlled trial with an error limit.
